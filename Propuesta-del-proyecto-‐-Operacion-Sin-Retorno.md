@@ -124,7 +124,7 @@ Luego de seleccionar alguno de los modos de juego, _(Un jugador o Cooperativo)_,
 
 Ejemplo menú de customización del personaje _(Juego Project Zombie no será exactamente así)_:
 
-![Ejemplo menu cuztomizacion de personaje](https://www.google.com/url?sa=i&url=https%3A%2F%2Fprojectzomboid.fandom.com%2Fwiki%2FCharacter_Customization&psig=AOvVaw1HzYbfuofp1qZdu6P5oOXw&ust=1748295355986000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCMDcke_Jv40DFQAAAAAdAAAAABAE)
+![Ejemplo menu cuztomizacion de personaje](https://static.wikia.nocookie.net/projectzomboid/images/b/b5/ProjectZomboid_FemaleCustomization.png/revision/latest?cb=20231005013042)
 
 #### Modo Cooperativo:
 En el modo _**“Cooperativo”**_ _(El modo multijugador)_, solo será posible jugar como mucho de a 2 personas ala vez, dependiendo de la dificultad seleccionada no solo cambiará lo anteriormente dicho si no que solo se le permitiran usar un cierto tipo de arma correspondiente a los usuarios, en el modo fácil, podrán utilizar todas las armas sin problemas, en el modo regular solo podrán utilizar las pistolas y los subfusiles sin posibilidad de utilizar los fusiles de asalto, y en el modo difícil solo podrán utilizar las pistolas como su único recurso para combatir.
