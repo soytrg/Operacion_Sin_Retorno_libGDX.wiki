@@ -24,45 +24,48 @@
 ## 1. Introducción
 
 ### 1.1 Objetivo
-Crear un videojuego de plataforma 2D utilizando Java y el framework LibGDX.
+Crear un videojuego de plataforma 2D, el mismo se va a desarrollar en el lenguaje de programación Java, con ayuda del framework LibGDX.
+
 
 ### 1.2 Alcance
-El proyecto incluirá tecnologías específicas y dos modos de juego: un jugador y cooperativo (hasta 2 jugadores).
+El alcance del proyecto son en parte las tecnologías utilizadas para la creación del videojuego, la versión “Un jugador” y la versión “Cooperativo” que la misma va a abarcar como mucho a 2 personas.
 
 ---
+
 
 ## 2. Descripción de la propuesta
 
 ### 2.1 Cómo se va a trabajar este proyecto
-Se utilizará el framework LibGDX. Algunos aspectos clave:
-- **Ambientes**: oscuros e incómodos para crear tensión.
-- **Banda sonora**: terror y sonido ambiental.
-- **Sistema de disparos y plataformas**: estilo del juego *Intrusión*.
-- **Power-ups**: que dan ventaja en combates.
-- Investigación previa → diseño de niveles, armas, customización → programación → testeo y corrección de errores.
+Para realizar la creación del videojuego se van a utilizar:
+* **Framework LibGDX**
+* **Niveles y sus ambientes**: se van a crear ambientes que den una sensación de intranquilidad e incomodidad al usuario.
+* **Banda sonora**: música de terror, o simplemente sonidos ambientales para que el usuario no se sienta seguro.
+* **Sistema de disparos**: apuntar y disparar con el mouse cercano a lo hecho en el juego llamado “Intrusión”
+* **Sistema de plataformas**: Parecido al juego “Intrusión”
+* **Power ups**: varias formas en las que el usuario podría llegar a tener un poco de ventaja en las peleas contra los enemigos
+
+Se realizará una debida investigación para poder utilizar las tecnologías y crear todo lo necesario para el desarrollo del videojuego. Luego se verá la parte del diseño en la cual se desarrollan los niveles con sus respectivos ambientes, las armas que el usuario va a utilizar, alguna customización que el usuario quiera hacer. Posterior a esta etapa, se realizará la programación correspondiente para el juego. Y por último se realizará la etapa de testeo en la cual se testea en busca de errores en el juego los cuales serán informados en un documento para su posterior análisis.
 
 ### 2.2 Descripción del juego
 
 **Título del juego:** *Operación Sin Retorno*
 
-**Contexto:**  
-Encarnas a Dimitri Tripaloski, un soldado ruso en 1936, enviado a una isla remota con instalaciones secretas nazis. Estas realizan experimentos inhumanos en prisioneros, creando criaturas caníbales.
+_**“Operación Sin Retorno”**_ es un juego en el cual te adentrarás en la piel de un soldado ruso llamado Dimitri Tripaloski, quien fue asignado a una misión que lo llevará a un mundo salvaje y perturbador, donde la cordura, el entorno hostil y los enemigos humanos o mutados amenazan constantemente al jugador.
 
-**Inspiraciones:**  
-- *The Forest* (caníbales)  
-- *Resident Evil 4* (armamento)  
-- *Intrusión* (2D y mecánicas)
+Ambientado en 1936, el juego sitúa a Dimitri en una isla remota, donde se descubren instalaciones secretas pertenecientes a fuerzas nazis. En estos laboratorios ocultos, se realizan experimentos inhumanos con prisioneros judíos, transformándolos en criaturas caníbales sedientas de sangre. Estas abominaciones, creadas a partir de torturas y alteraciones biológicas, son uno de los principales peligros que deberá enfrentar el jugador a lo largo de su travesía.
 
-**Jugabilidad:**  
-Mezcla sigilo, acción táctica y supervivencia psicológica. El objetivo es sobrevivir... y escapar.
+A través de una mezcla de sigilo, acción táctica y supervivencia psicológica, el jugador deberá avanzar por escenarios cada vez más tétricos, desbloqueando armamento, mejorando su equipo y resistiendo los horrores tanto físicos como mentales del entorno… mientras busca una sola cosa: escapar con vida.
+
+Inspirado en títulos como **The Forest** _(caníbales)_, **Resident Evil 4** _(sistema de armamento)_, e **Intrusión** _(modo de juego 2D)_, Operación Sin Retorno ofrece una experiencia intensa donde sobrevivir puede parecer fácil, pero escapar es otra historia.
+
+![Titulo del juego](https://cdn.discordapp.com/attachments/1277709243226525768/1363275249801625861/uriifs3A2F2FM2F5ddc73e1-f97b-47ba-9c45-9e2e05523bc6.png?ex=68343dc3&is=6832ec43&hm=b49d0d83f3162136aa0cb24e089b7ed4d1d5c7e085a40516c4dacc6b72d19fbc&)
 
 ### 2.3 Cómo va a ser el diseño del juego
+El juego va a ser del tipo plataforma en 2D con vista lateral, el usuario dependiendo del nivel va a poder o no agarrarse de ciertas superficies las cuales le servirán para poder defenderse de sus enemigos. El ambiente va a ser uno oscuro, va a hacer de noche por casi todo el juego, los ambientes trataran de infundir el terror en el usuario, y de dar una pizca de incomodidad e intriga de lo que el usuario podría llegaras a encontrar a lo largo de los niveles. al final de cada nivel exceptuando el primero ya que el mismo solo servirá como un tutorial para que el usuario entienda las mecánicas del juego, habrá un mini boss el cual el usuario deberá derrotar para pasar al siguiente nivel, en el último nivel el usuario se enfrenta al boss final el cual seria el mas dificil y complicado	
+	
+Ejemplo de agarrarse de superficies: (Juego: Intrusion)
 
-- Juego 2D de plataformas con vista lateral.
-- Niveles oscuros, clima nocturno, sensación de terror.
-- Tutorial en el primer nivel.
-- Mini boss al final de cada nivel (excepto el primero).
-- Boss final en el último nivel.
+
 
 #### Mecánica de sigilo
 - *Sigilosa*: esconderse, matar silenciosamente. Menos enemigos.
